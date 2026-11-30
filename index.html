@@ -34,9 +34,9 @@
     .overview-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:24px 0 36px; }
     .ov-box { background:var(--white); border:1px solid var(--line); border-top:3px solid var(--coral); padding:16px; }
     .ov-box strong { font-family:'Cormorant Garamond',serif; font-size:1.25rem; display:block; }
-    .events-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; }
-    .ev-card { background:var(--white); border:1px solid var(--line); padding:16px; cursor:pointer; display:flex; flex-direction:column; justify-content:space-between; transition:transform 0.2s; }
-    .ev-card:hover { border-color:var(--coral); transform:translateY(-3px); }
+    .events-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-top:16px; }
+    .ev-card { background:var(--white); border:1px solid var(--line); padding:16px; display:flex; flex-direction:column; justify-content:space-between; }
+    .ev-card:hover { border-color:var(--coral); }
     .ev-num { font-family:'Cinzel Decorative',serif; color:var(--coral); font-size:1.1rem; }
     .ev-title { font-size:0.84rem; font-weight:600; margin:8px 0 6px; }
     .ev-short { font-size:0.78rem; color:var(--muted); }
@@ -44,14 +44,10 @@
     .after-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
     .full { grid-column:span 2; }
     .quiz-box { background:var(--white); padding:28px; box-shadow:0 16px 36px rgba(0,0,0,0.25); }
-    .q-opt { display:block; width:100%; text-align:left; padding:11px 14px; margin-bottom:8px; background:var(--ivory); border:1px solid var(--line); cursor:pointer; font-family:inherit; }
-    .q-opt.correct { background:#E3F3E8; border-color:#2E7D4F; font-weight:600; }
-    .q-opt.wrong { background:#FBE6E4; border-color:var(--coral); }
-    .btn { background:var(--coral); color:var(--white); border:none; padding:10px 20px; text-transform:uppercase; font-size:0.74rem; letter-spacing:0.12em; cursor:pointer; margin-top:10px; }
+    .q-item { margin-bottom:18px; padding-bottom:14px; border-bottom:1px solid var(--line); }
+    .q-item:last-child { border-bottom:none; margin-bottom:0; }
+    details summary { cursor:pointer; color:var(--coral); font-size:0.8rem; font-weight:600; margin-top:6px; text-transform:uppercase; letter-spacing:0.08em; }
     footer { background:var(--charcoal); color:#CCC; padding:36px 28px; font-size:0.8rem; }
-    .modal { position:fixed; inset:0; background:rgba(0,0,0,0.7); display:none; align-items:center; justify-content:center; padding:20px; z-index:100; }
-    .modal.open { display:flex; }
-    .modal-box { background:var(--ivory); max-width:520px; width:100%; padding:30px; position:relative; }
     @media(max-width:950px){ .hero,.two-col,.overview-grid,.events-grid,.after-grid{ grid-template-columns:1fr; } .full{ grid-column:span 1; } .split-bottom{ background:var(--ivory); } }
   </style>
 </head>
@@ -115,3 +111,5 @@
     <span class="tag">Section II &bull; Executive Administration</span>
     <h2 style="font-size:2.4rem;">THE PRESIDENCY</h2>
     <div class="overview-grid">
+      <div class="ov-box"><span class="tag">Terms in Office</span><strong>1 Term (1825–1829)</strong><p style="font-size:0.78rem;color:var(--muted);">Inaugurated March 4, 1825; defeated by Andrew Jackson in 1828.</p></div>
+      <div class="ov-box"><span class="tag">Political Party</span><strong>Democratic-Republican</strong><p style="font-size:0.78rem;color:var(--muted);">Led the National Republican faction favoring federal modernization.</p></div>
