@@ -17,6 +17,8 @@
     .hero h1 { font-size:clamp(2.4rem,4.5vw,4rem); line-height:1.08; margin-bottom:18px; }
     .hero-flex { display:flex; gap:22px; align-items:flex-end; flex-wrap:wrap; }
     .portrait { width:165px; border:6px solid var(--white); box-shadow:0 10px 25px rgba(0,0,0,0.12); filter:grayscale(100%); }
+        .sec-img { width:100%; height:190px; object-fit:cover; border:4px solid var(--white); box-shadow:0 6px 18px rgba(0,0,0,0.08); margin-bottom:14px; display:block; }
+    .img-cap { font-size:0.72rem; color:var(--muted); font-style:italic; margin:-8px 0 14px; display:block; }
     .plaque-wrap { background:linear-gradient(135deg,#EAE4DC,#D6CBBF); padding:32px; border-left:28px solid #D5D5D7; }
     .plaque { background:var(--white); border:7px solid #2A2522; padding:20px; margin-bottom:16px; }
     .tag { font-size:0.68rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--coral); display:block; margin-bottom:6px; font-weight:600; }
@@ -108,6 +110,16 @@
   </section>
 
   <section id="pres" class="section">
+            <div style="max-width:1200px;margin:20px auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+          <div>
+            <img class="sec-img" src="https://wikimedia.org" alt="John Quincy Adams Birthplace in Quincy, MA">
+            <span class="img-cap">Birthplace in Braintree (Quincy), MA</span>
+          </div>
+          <div>
+            <img class="sec-img" src="https://wikimedia.org" alt="First Lady Louisa Catherine Adams">
+            <span class="img-cap">First Lady Louisa Catherine Adams</span>
+          </div>
+        </div>
     <span class="tag">Section II &bull; Executive Administration</span>
     <h2 style="font-size:2.4rem;">THE PRESIDENCY</h2>
     <div class="overview-grid">
@@ -136,6 +148,18 @@
       <div>
         <span class="tag">Section III &bull; Second Career in Congress</span>
         <h2 style="color:var(--coral);font-size:2.1rem;">AFTER THE PRESIDENCY</h2>
+                <h2 style="color:var(--coral);font-size:2.1rem;">AFTER THE PRESIDENCY</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;">
+          <div>
+            <img class="sec-img" src="https://wikimedia.org" alt="Peacefield estate in Quincy, MA">
+            <span class="img-cap">Peacefield Home in Quincy, MA</span>
+          </div>
+          <div>
+            <img class="sec-img" src="https://wikimedia.org" alt="The Amistad Supreme Court Case">
+            <span class="img-cap">Defending the Amistad Captives (1841)</span>
+          </div>
+        </div>
+        <div class="after-grid">
         <div class="after-grid">
           <div class="card"><span class="tag">Place of Residence</span><p style="font-size:0.85rem;">Returned to his family estate, <strong>Peacefield</strong> in Quincy, Massachusetts, while serving congressional sessions in <strong>Washington, D.C.</strong></p></div>
           <div class="card"><span class="tag">Date &amp; Cause of Death</span><p style="font-size:0.85rem;">Died <strong>February 23, 1848</strong> (age 80) from a <strong>cerebral hemorrhage (stroke)</strong> two days after collapsing on the House floor.</p></div>
