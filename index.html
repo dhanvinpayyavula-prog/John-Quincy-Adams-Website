@@ -17,7 +17,7 @@
     .hero h1 { font-size:clamp(2.4rem,4.5vw,4rem); line-height:1.08; margin-bottom:18px; }
     .hero-flex { display:flex; gap:22px; align-items:flex-end; flex-wrap:wrap; }
     .portrait { width:165px; border:6px solid var(--white); box-shadow:0 10px 25px rgba(0,0,0,0.12); filter:grayscale(100%); }
-    .sec-img { width:100%; height:auto; max-height:360px; object-fit:contain; background:var(--white); border:4px solid var(--white); box-shadow:0 6px 18px rgba(0,0,0,0.08); margin-bottom:14px; display:block; }
+            .sec-img { width:100%; height:auto; max-height:360px; object-fit:contain; background:var(--white); border:4px solid var(--white); box-shadow:0 6px 18px rgba(0,0,0,0.08); margin-bottom:14px; display:block; }
     .img-cap { font-size:0.72rem; color:var(--muted); font-style:italic; margin:-8px 0 14px; display:block; }
     .plaque-wrap { background:linear-gradient(135deg,#EAE4DC,#D6CBBF); padding:32px; border-left:28px solid #D5D5D7; }
     .plaque { background:var(--white); border:7px solid #2A2522; padding:20px; margin-bottom:16px; }
@@ -42,7 +42,6 @@
     .ev-num { font-family:'Cinzel Decorative',serif; color:var(--coral); font-size:1.1rem; }
     .ev-title { font-size:0.84rem; font-weight:600; margin:8px 0 6px; }
     .ev-short { font-size:0.78rem; color:var(--muted); }
-    .event-imgs-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:28px; }
     .split-bottom { background:linear-gradient(to right,var(--ivory) 52%,var(--charcoal) 48%); padding:60px 28px; }
     .after-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
     .full { grid-column:span 2; }
@@ -51,7 +50,7 @@
     .q-item:last-child { border-bottom:none; margin-bottom:0; }
     details summary { cursor:pointer; color:var(--coral); font-size:0.8rem; font-weight:600; margin-top:6px; text-transform:uppercase; letter-spacing:0.08em; }
     footer { background:var(--charcoal); color:#CCC; padding:36px 28px; font-size:0.8rem; }
-    @media(max-width:950px){ .hero,.two-col,.overview-grid,.events-grid,.event-imgs-grid,.after-grid{ grid-template-columns:1fr; } .full{ grid-column:span 1; } .split-bottom{ background:var(--ivory); } }
+    @media(max-width:950px){ .hero,.two-col,.overview-grid,.events-grid,.after-grid{ grid-template-columns:1fr; } .full{ grid-column:span 1; } .split-bottom{ background:var(--ivory); } }
   </style>
 </head>
 <body>
@@ -62,7 +61,6 @@
       <a href="#pres">Presidency</a>
       <a href="#after">After Presidency</a>
       <a href="#quiz">Quiz</a>
-      <a href="#reflection">Reflection</a>
     </nav>
   </header>
 
@@ -112,6 +110,10 @@
   </section>
 
   <section id="pres" class="section">
-    <div style="max-width:1200px;margin:20px auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
-      <div>
-        <img class="sec-img" src="https://newengland.com" alt="John Quincy Adams Birthplace in Quincy, MA">
+            <div style="max-width:1200px;margin:20px auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+          <div>
+            <img class="sec-img" src="https://newengland.com" alt="John Quincy Adams Birthplace in Quincy, MA">
+            <span class="img-cap">Birthplace in Braintree (Quincy), MA</span>
+          </div>
+          <div>
+            <img class="sec-img" src="https://alamy.com" alt="First Lady Louisa Catherine Adams">
