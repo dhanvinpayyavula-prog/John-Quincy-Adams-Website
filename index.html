@@ -17,7 +17,7 @@
     .hero h1 { font-size:clamp(2.4rem,4.5vw,4rem); line-height:1.08; margin-bottom:18px; }
     .hero-flex { display:flex; gap:22px; align-items:flex-end; flex-wrap:wrap; }
     .portrait { width:165px; border:6px solid var(--white); box-shadow:0 10px 25px rgba(0,0,0,0.12); filter:grayscale(100%); }
-            .sec-img { width:100%; height:auto; max-height:360px; object-fit:contain; background:var(--white); border:4px solid var(--white); box-shadow:0 6px 18px rgba(0,0,0,0.08); margin-bottom:14px; display:block; }
+    .sec-img { width:100%; height:auto; max-height:360px; object-fit:contain; background:var(--white); border:4px solid var(--white); box-shadow:0 6px 18px rgba(0,0,0,0.08); margin-bottom:14px; display:block; }
     .img-cap { font-size:0.72rem; color:var(--muted); font-style:italic; margin:-8px 0 14px; display:block; }
     .plaque-wrap { background:linear-gradient(135deg,#EAE4DC,#D6CBBF); padding:32px; border-left:28px solid #D5D5D7; }
     .plaque { background:var(--white); border:7px solid #2A2522; padding:20px; margin-bottom:16px; }
@@ -42,6 +42,7 @@
     .ev-num { font-family:'Cinzel Decorative',serif; color:var(--coral); font-size:1.1rem; }
     .ev-title { font-size:0.84rem; font-weight:600; margin:8px 0 6px; }
     .ev-short { font-size:0.78rem; color:var(--muted); }
+    .event-imgs-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:28px; }
     .split-bottom { background:linear-gradient(to right,var(--ivory) 52%,var(--charcoal) 48%); padding:60px 28px; }
     .after-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
     .full { grid-column:span 2; }
@@ -50,7 +51,7 @@
     .q-item:last-child { border-bottom:none; margin-bottom:0; }
     details summary { cursor:pointer; color:var(--coral); font-size:0.8rem; font-weight:600; margin-top:6px; text-transform:uppercase; letter-spacing:0.08em; }
     footer { background:var(--charcoal); color:#CCC; padding:36px 28px; font-size:0.8rem; }
-    @media(max-width:950px){ .hero,.two-col,.overview-grid,.events-grid,.after-grid{ grid-template-columns:1fr; } .full{ grid-column:span 1; } .split-bottom{ background:var(--ivory); } }
+    @media(max-width:950px){ .hero,.two-col,.overview-grid,.events-grid,.event-imgs-grid,.after-grid{ grid-template-columns:1fr; } .full{ grid-column:span 1; } .split-bottom{ background:var(--ivory); } }
   </style>
 </head>
 <body>
@@ -61,6 +62,7 @@
       <a href="#pres">Presidency</a>
       <a href="#after">After Presidency</a>
       <a href="#quiz">Quiz</a>
+      <a href="#reflection">Reflection</a>
     </nav>
   </header>
 
@@ -72,7 +74,7 @@
           <p style="font-size:0.92rem;color:var(--muted);margin-bottom:16px;">6th U.S. President (1825–1829), eldest son of John Adams, master diplomat, and relentless opponent of slavery in Congress.</p>
           <a href="#early" style="text-decoration:none;color:var(--ink);font-size:0.82rem;font-weight:600;">Explore Biography &rarr;</a>
         </div>
-        <img class="portrait" src="https://www.whitehouse.gov/wp-content/uploads/2026/05/p06.jpg" alt="John Quincy Adams">
+        <img class="portrait" src="https://whitehouse.gov" alt="John Quincy Adams">
       </div>
     </div>
     <div class="plaque-wrap">
@@ -110,164 +112,6 @@
   </section>
 
   <section id="pres" class="section">
-            <div style="max-width:1200px;margin:20px auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
-          <div>
-            <img class="sec-img" src="https://newengland.com/wp-content/uploads/Adams-National-Historical-Park-John-Birthplace.jpg" alt="John Quincy Adams Birthplace in Quincy, MA">
-            <span class="img-cap">Birthplace in Braintree (Quincy), MA</span>
-          </div>
-          <div>
-            <img class="sec-img" src="https://c8.alamy.com/comp/DAG5DM/portrait-of-first-lady-louisa-catherine-adams-wife-of-john-quincy-DAG5DM.jpg" alt="First Lady Louisa Catherine Adams">
-            <span class="img-cap">First Lady Louisa Catherine Adams</span>
-          </div>
-        </div>
-    <span class="tag">Section II &bull; Executive Administration</span>
-    <h2 style="font-size:2.4rem;">THE PRESIDENCY</h2>
-    <div class="overview-grid">
-      <div class="ov-box"><span class="tag">Terms in Office</span><strong>1 Term (1825–1829)</strong><p style="font-size:0.78rem;color:var(--muted);">Inaugurated March 4, 1825; defeated by Andrew Jackson in 1828.</p></div>
-      <div class="ov-box"><span class="tag">Political Party</span><strong>Democratic-Republican</strong><p style="font-size:0.78rem;color:var(--muted);">Led the National Republican faction favoring federal modernization.</p></div>
-      <div class="ov-box"><span class="tag">Vice President</span><strong>John C. Calhoun</strong><p style="font-size:0.78rem;color:var(--muted);">Served under Adams, though Calhoun opposed his tariff policies.</p></div>
-      <div class="ov-box"><span class="tag">Key Influences</span><strong>Henry Clay &amp; John Adams</strong><p style="font-size:0.78rem;color:var(--muted);">Secretary of State Henry Clay shaped his “American System,” alongside his father John Adams and wife Louisa.</p></div>
-    </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:28px;">
+    <div style="max-width:1200px;margin:20px auto;padding:0 28px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
       <div>
-        <img class="sec-img" src="https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/john-quincy-adams-portrait-gilbert-stuart-1818-war-is-hell-store.jpg" alt="Presidential Portrait by Gilbert Stuart">
-        <span class="img-cap">Official Presidential Portrait by Gilbert Stuart (1818)</span>
-      </div>
-      <div>
-        <img class="sec-img" src="https://storage.googleapis.com/historysnacks_images/2J7OCTnC.jpg" alt="Opening of the Erie Canal 1825">
-        <span class="img-cap">Erie Canal (Completed Oct 1825 during Adams’s term)</span>
-      </div>
-    </div>
-    <h3 style="font-size:1.1rem;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:12px;">10 Important Events &amp; Acts During His Presidency</h3>
-       <div class="events-grid">
-      <div class="ev-card">
-        <div>
-          <img src="https://wikimedia.org" alt="John Quincy Adams 1825" style="width:100%;height:115px;object-fit:cover;margin-bottom:10px;border-bottom:1px solid var(--line);">
-          <span class="ev-num">01 &bull; FEB 1825</span>
-          <div class="ev-title">1824 House Election (“Corrupt Bargain”)</div>
-        </div>
-        <p class="ev-short">Won presidency via House vote with Henry Clay’s support after no candidate won an electoral majority.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <img src="https://wikimedia.org" alt="Erie Canal Locks" style="width:100%;height:115px;object-fit:cover;margin-bottom:10px;border-bottom:1px solid var(--line);">
-          <span class="ev-num">02 &bull; OCT 1825</span>
-          <div class="ev-title">Opening of the Erie Canal</div>
-        </div>
-        <p class="ev-short">Celebrated completion of the 363-mile canal linking the Great Lakes to New York.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <span class="ev-num">03 &bull; DEC 1825</span>
-          <div class="ev-title">First Annual Message &amp; National Program</div>
-        </div>
-        <p class="ev-short">Proposed federal funding for roads, canals, a national university, and observatories.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <img src="https://wikimedia.org" alt="Creek Leader Menawa" style="width:100%;height:115px;object-fit:cover;margin-bottom:10px;border-bottom:1px solid var(--line);">
-          <span class="ev-num">04 &bull; JAN 1826</span>
-          <div class="ev-title">Treaty of Washington (1826)</div>
-        </div>
-        <p class="ev-short">Nullified the coerced Treaty of Indian Springs to protect Creek Nation lands in Georgia.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <span class="ev-num">05 &bull; 1826</span>
-          <div class="ev-title">Panama Congress Diplomatic Debate</div>
-        </div>
-        <p class="ev-short">Pushed to send U.S. delegates to Simón Bolívar’s conference of Latin American republics.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <span class="ev-num">06 &bull; 1826–27</span>
-          <div class="ev-title">British West Indies Trade Closure</div>
-        </div>
-        <p class="ev-short">Retaliatory tariff disputes led Britain to close Caribbean ports to U.S. merchant ships.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <span class="ev-num">07 &bull; MAY 1827</span>
-          <div class="ev-title">Cumberland Road Extension Funding</div>
-        </div>
-        <p class="ev-short">Signed federal appropriations extending the National Road westward through Ohio.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <img src="https://wikimedia.org" alt="John C. Calhoun" style="width:100%;height:115px;object-fit:cover;margin-bottom:10px;border-bottom:1px solid var(--line);">
-          <span class="ev-num">08 &bull; MAY 1828</span>
-          <div class="ev-title">Tariff of 1828 (“Tariff of Abominations”)</div>
-        </div>
-        <p class="ev-short">Signed high protective tariff shielding Northern factories that angered Southern states.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <span class="ev-num">09 &bull; JULY 1828</span>
-          <div class="ev-title">C&amp;O Canal &amp; B&amp;O Railroad Groundbreaking</div>
-        </div>
-        <p class="ev-short">Turned the first spadeful of earth for the Chesapeake and Ohio Canal on July 4, 1828.</p>
-      </div>
-
-      <div class="ev-card">
-        <div>
-          <img src="https://wikimedia.org" alt="1828 Electoral College Map" style="width:100%;height:115px;object-fit:contain;background:#fff;margin-bottom:10px;border-bottom:1px solid var(--line);">
-          <span class="ev-num">10 &bull; NOV 1828</span>
-          <div class="ev-title">1828 Election &amp; Two-Party Politics</div>
-        </div>
-        <p class="ev-short">Lost re-election to Andrew Jackson (178–83 electoral votes), cementing mass-voter party politics.</p>
-      </div>
-    </div>
-
-  </section>
-
-  <section id="after" class="split-bottom">
-    <div class="container two-col">
-      <div>
-        <span class="tag">Section III &bull; Second Career in Congress</span>
-        <h2 style="color:var(--coral);font-size:2.1rem;">AFTER THE PRESIDENCY</h2>
-                <h2 style="color:var(--coral);font-size:2.1rem;">AFTER THE PRESIDENCY</h2>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;">
-          <div>
-            <img class="sec-img" src="https://live.staticflickr.com/1833/30171213548_c846644a0f_b.jpg" alt="Peacefield estate in Quincy, MA">
-            <span class="img-cap">Peacefield Home in Quincy, MA</span>
-          </div>
-          <div>
-            <img class="sec-img" src="https://law2.umkc.edu/faculty/projects/FTrials/amistad/amistad14.jpg" alt="The Amistad Supreme Court Case">
-            <span class="img-cap">Defending the Amistad Captives (1841)</span>
-          </div>
-        </div>
-        <div class="after-grid">
-          <div class="card"><span class="tag">Place of Residence</span><p style="font-size:0.85rem;">Returned to his family estate, <strong>Peacefield</strong> in Quincy, Massachusetts, while serving congressional sessions in <strong>Washington, D.C.</strong></p></div>
-          <div class="card"><span class="tag">Date &amp; Cause of Death</span><p style="font-size:0.85rem;">Died <strong>February 23, 1848</strong> (age 80) from a <strong>cerebral hemorrhage (stroke)</strong> two days after collapsing on the House floor.</p></div>
-          <div class="card full"><span class="tag">Post-Presidency Activities (1831–1848)</span><p style="font-size:0.85rem;">Elected to the <strong>U.S. House of Representatives</strong> (1831–48), the only former president to serve in the House. Known as <em>“Old Man Eloquent,”</em> he fought an 8-year battle to repeal the anti-slavery <strong>Gag Rule</strong> (1844), argued before the Supreme Court in 1841 to free the <em>La Amistad</em> captives, and helped establish the <strong>Smithsonian Institution</strong> (1846).</p></div>
-          <div class="card full"><span class="tag">Legacy &amp; How We Remember Him</span><p style="font-size:0.85rem;">Remembered as one of America’s greatest diplomats, a 60-year diarist of early U.S. history, and a fearless anti-slavery champion who put conscience above party.</p></div>
-        </div>
-      </div>
-        
-      <div id="quiz" class="quiz-box">
-        <span class="tag">Interactive Knowledge Check</span>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.55rem;margin-bottom:14px;">Test Your JQA Knowledge</h3>
-        <div class="q-item"><strong>1. Where did John Quincy Adams study in Europe before Harvard?</strong><details><summary>Reveal Answer</summary><p style="font-size:0.85rem;margin-top:6px;">A private school in Paris (1778–79) and the University of Leiden in the Netherlands (1780).</p></details></div>
-        <div class="q-item"><strong>2. Why did he break with the Federalist Party in 1808?</strong><details><summary>Reveal Answer</summary><p style="font-size:0.85rem;margin-top:6px;">He supported Thomas Jefferson’s 1807 Embargo Act to protect American rights, angering New England Federalists.</p></details></div>
-        <div class="q-item"><strong>3. How many terms did he serve, and who was his Vice President?</strong><details><summary>Reveal Answer</summary><p style="font-size:0.85rem;margin-top:6px;">1 term (1825–1829) with Vice President John C. Calhoun.</p></details></div>
-        <div class="q-item"><strong>4. Which 1828 law did Southern critics call the “Tariff of Abominations”?</strong><details><summary>Reveal Answer</summary><p style="font-size:0.85rem;margin-top:6px;">The Tariff of 1828, which placed high protective taxes on imported goods.</p></details></div>
-        <div class="q-item"><strong>5. What unique office did he hold from 1831 until his death in 1848?</strong><details><summary>Reveal Answer</summary><p style="font-size:0.85rem;margin-top:6px;">U.S. House Representative—fighting against the expansion of slavery and repealing the Gag Rule.</p></details></div>
-      </div>
-    </div>
-  </section>
-  <footer>
-    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;">
-      <div><strong class="brand" style="color:white;">ADAMS ARCHIVE</strong><p>John Quincy Adams U.S. History Project</p></div>
-      <div><strong style="color:white;">Sources Cited:</strong> Bemis, Samuel Flagg. “John Quincy Adams.” <em>Encyclopædia Britannica</em> &bull; <em>Memoirs of John Quincy Adams</em></div>
-    </div>
-  </footer>
-</body>
-</html>
+        <img class="sec-img" src="https://newengland.com" alt="John Quincy Adams Birthplace in Quincy, MA">
